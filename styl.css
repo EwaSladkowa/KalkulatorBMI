@@ -1,0 +1,60 @@
+:root {
+  --baner-color: #4a6572;
+  --panel-lewy: #88b04b;
+  --panel-prawy: #f0f8ea;
+  --stopka: #4a6572;
+  --hover: #00a896;
+}
+
+.baner {
+  background-color: var(--baner-color);
+  height: 50px;
+  font-family: Arial;
+  text-align: center;
+}
+
+.panel-lewy {
+  background-color: var(--panel-lewy);
+  height: 600px;
+  width: 25%;
+  float: left;
+}
+
+.panel-prawy {
+  background-color: var(--panel-prawy);
+  height: 600px;
+  width: 75%;
+  text-align: center;
+  float: right;
+  align-items: center;
+}
+
+.stopka {
+  background-color: var(--stopka);
+  font-family: Arial;
+  text-align: right;
+}
+
+form {
+  width: 150px;
+}
+
+table {
+  margin: 30px;
+  border: 1px solid;
+  width: 80%;
+}
+
+.tr1 {
+  border: 1px solid;
+  background-color: var(--panel-lewy);
+}
+
+td {
+  border: 1px solid;
+}
+
+tr:hover {
+  background-color: var(--hover);
+  color: white;
+}
